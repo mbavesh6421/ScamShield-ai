@@ -1,0 +1,7 @@
+model,test,acc,precision,recall,f1
+UCI only,UCI test (clean),0.9928251121076234,1.0,0.9463087248322147,0.9724137931034482
+UCI only,Indian unseen templates,0.715,1.0,0.43,0.6013986013986014
+UCI only,Indian unseen + obfuscated,0.69,1.0,0.38,0.5507246376811594
+UCI + Indian data,UCI test (clean),0.9919282511210762,1.0,0.9395973154362416,0.9688581314878892
+UCI + Indian data,Indian unseen templates,1.0,1.0,1.0,1.0
+UCI + Indian data,Indian unseen + obfuscated,0.99,1.0,0.98,0.98989898989899
